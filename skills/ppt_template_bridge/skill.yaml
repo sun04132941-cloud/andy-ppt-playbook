@@ -1,0 +1,5 @@
+name: "ppt_template_bridge"
+title: "PPT 模板桥"
+description: "进入国内外免费 PPT 模板站预览、下载、拆解版式配色动画，并把可借鉴元素喂给 ppt-master 复用。使用者要找模板、借模板版式、看动态 Morph 效果、做模板对比图时用。守授权：署名保留、禁商用只作参考、不绕登录付费墙。"
+category: "Work and knowledge"
+include_in_prompt: true

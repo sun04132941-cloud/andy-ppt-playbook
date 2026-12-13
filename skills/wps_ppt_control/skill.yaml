@@ -1,0 +1,5 @@
+name: "wps_ppt_control"
+title: "WPS 演示控制与 PPTX 动画"
+description: "控制 使用者电脑上的 WPS 演示：COM 打开/读回字体标题动画切换、放映截帧验证；给 PPTX 注入原生动画（淡入/擦入等）与切换（淡入/推入/Morph 平滑）；字体安装与嵌入。做 PPT 动画、Morph、WPS 设置、字体落地、放映验证时用。"
+category: "Work and knowledge"
+include_in_prompt: true
