@@ -1,7 +1,7 @@
 # 个人 PPT 风格规范（公开完整版）
 
 > 定版：2026-12-12，2026-12-13 补充进程动画与触发规则后完整公开。下次做 PPT 直接套用本规范，不用重新问。
-> 来源：作者逐页点评与明确要求、物业工程汇报设计规范、五套参考模板深读、impeccable 审查记录。
+> 来源：作者逐页点评与明确要求、物业工程汇报设计规范、五套参考模板深读、impeccable 审查记录。文中提及的第三方 skill 与工具出处、许可证见仓库根目录 [CREDITS.md](../CREDITS.md)。
 > 冲突处理：本规范与旧设计规范不一致处，以本规范（最新决定）为准。公开版仅脱敏个人与单位信息，规矩一条不漏。
 
 ## 0. 总原则
@@ -223,7 +223,7 @@
 - 剩余两成：真实工作照片嵌入、字体在 WPS 落地确认、逐页细节打磨。
 
 ## 补充参考六（2026-12-13 zhouxing-ppt-skill 精华提炼融入）
-来源：ZhouXing-AI/zhouxing-ppt-skill 的 SKILL.md 与 references（authoring/typography/chart-composition/content-layout/player）。试看 Pinboard 共创演示认可后，提炼精华融入本规范。以下与前文重复的不再抄，只收新增或更严的条目，全册通用，不限 HTML 演示。
+来源：[ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill)（MIT，见 [CREDITS.md](../CREDITS.md)）的 SKILL.md 与 references（authoring/typography/chart-composition/content-layout/player）。试看 Pinboard 共创演示认可后，提炼精华融入本规范。以下与前文重复的不再抄，只收新增或更严的条目，全册通用，不限 HTML 演示。
 
 页面纪律：
 - **主题名、制作标签不上幻灯片**：封面、结尾、页脚不印主题名/技能名/版式名/图表类型名/「示例数据」字样。标题表达内容或结论；单位、图例、口径、来源属于内容，保留。数据是示意的，在交付说明里讲清，不在页面上打标签。

@@ -14,6 +14,7 @@
 | `skills/ppt_template_bridge/` | 进入模板站预览、做对比图、下载拆解、借版式重建的流程 |
 | `examples/把提案摊开来谈-共创版.pptx` | 9 页可编辑示例：暖纸拼贴风、进程动画、两处 Morph |
 | `examples/HTML与PPT对比图.png` | HTML 原版与 PPTX 重建版封面并排对比 |
+| `CREDITS.md` | 致谢与出处：第三方插件/skill/字体/模板站逐项标注作者、原仓库、许可证与使用方式 |
 
 ## 怎么用
 
@@ -26,7 +27,7 @@
 ## 示例说明
 
 - 示例 PPTX 标题字体为 Glow Sans SC Compressed ExtraBold（未来荧黑），正文 Noto Sans SC。字体未嵌入文件，使用前请自行安装这两款可免费商用字体，否则标题会回退为系统字体。
-- 示例的拼贴配图与主题灵感来自开源项目 [ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill)（五套 HTML 演示主题），本仓库不包含其主题资产与字体文件，特此致谢。HTML 演示制作请直接使用原仓库。
+- 示例的拼贴配图由开源项目 [ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill)（五套 HTML 演示主题，MIT）Pinboard 共创主题的原创 SVG 配图渲染而来，版权归原作者（昼星AI说），在此保留声明并致谢；本仓库不收录其主题资产包与字体文件。HTML 演示制作请直接使用原仓库。全部第三方出处见 [CREDITS.md](CREDITS.md)。
 - 示例中涉及的投入产出等数字为示意口径，未编造真实数据。
 
 ## 成果清单
@@ -39,10 +40,11 @@
 ## 更新日志
 
 - 2026-12-13：首版。公开版风格规范、提案级方法、免费模板清单、两个技能、共创示例与对比图。
+- 2026-12-13：补齐第三方出处标注。新增 CREDITS.md，逐项标注所涉插件/skill/字体/模板站的作者、原仓库、许可证与使用方式；LICENSE 明确 MIT 仅覆盖自有内容。
 - 2026-12-13：主规范完整版入仓。个人 PPT 风格规范扩为 263 行完整版（补充参考一至六、模板定版、触发规则、进程动画全收），新增物业工程汇报设计规范完整版 97 行；仅脱敏个人与单位信息，规矩一条不漏。
 
 后续更新会持续追加到本节：新主题试看、动画手法、模板来源与验收经验。
 
 ## 许可证
 
-MIT，见 `LICENSE`。第三方模板、字体与配图遵循各自授权，使用前请核对来源说明。
+MIT，见 `LICENSE`；该许可证仅覆盖本仓库自有内容。第三方插件、skill、字体、配图与模板站遵循各自授权，逐项出处见 [CREDITS.md](CREDITS.md)，使用前请核对。

@@ -8,9 +8,11 @@ metadata:
 
 # WPS 演示控制与 PPTX 动画
 
-2026-12-13 学习沉淀。来源：player462/dsh-pptx-animation（MIT）、
-hfz14263/ppt-motion-skill（MIT）、yb2460/harness-anything 的 cli-anything-wps（MIT），
-只借鉴手法、自己实现（scripts/pptx_motion.py），并在 实测的 WPS 12.1 上实测。
+2026-12-13 学习沉淀。借鉴来源（出处详见仓库根目录 CREDITS.md）：
+[player462/dsh-pptx-animation](https://github.com/player462/dsh-pptx-animation)（MIT）、
+[hfz14263/ppt-motion-skill](https://github.com/hfz14263/ppt-motion-skill)（MIT）、
+[yb2460/harness-anything](https://github.com/yb2460/harness-anything) 的 cli-anything-wps（MIT），
+只借鉴手法、自己实现（scripts/pptx_motion.py），未复制上述仓库代码，并在 实测的 WPS 12.1 上实测。
 实测结论与 references/measured-wps.md 为准，与仓库说法冲突时信实测。
 
 ## 两条路线
