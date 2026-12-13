@@ -128,3 +128,14 @@ WPS 打开国外 Morph/Zoom 模板时，务必先放映实测；效果降级或�
 | 安全检查 | 安全检查 消防设施 灭火器 | fire safety inspection, fire extinguisher check | Pexels |
 
 选图规矩：封面图留白给标题、文图分离；真人用背影/剪影/局部，不用正脸大图；设备图优先用 使用者自己的现场照片，图库图只作氛围与章节页；每张外来图登记来源与授权。
+
+
+## 灵感站（只借手法，图不直接用）
+
+| 来源 | 定位 | 授权要点 | 物业工程用法 |
+|---|---|---|---|
+| [Pinterest](https://www.pinterest.com/) | 全球视觉发现与收藏画板 | 图版权归创作者，官方明示使用须向版权持有人许可；无授权标识筛选 | 封面构图、配色、电梯/夜景氛围参考；检索 `residential community night`、`elevator maintenance`、`energy saving infographic` |
+| [Behance](https://www.behance.net/) | Adobe 设计师作品集 | 作者保留全部权利，平台仅展示推广许可；个别 CC/付费按标注 | 提案级版式、年报骨架、数据可视化手法；检索 `annual report design`、`sustainability report`、`dashboard UI` |
+| [花瓣网](https://huaban.com/) | 中文采集画板 | 灵感区采集图版权归原作者，采集不等于授权；商用素材频道标注授权才可按协议用 | 中文版式、海报构图、配色采集；检索 `物业汇报PPT`、`小区夜景`、`节能降耗海报` |
+
+选图流程：灵感站找构图 → 免费图库（Unsplash/Pexels/Pixabay）找同主题授权图 → 真实工作照片优先。选用要求免费且符合目标主题，不符合免费授权的一律只作灵感不下载。

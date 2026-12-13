@@ -76,6 +76,9 @@ OFL 允许免费商用与嵌入，但不得单独出售字体本身；再分发�
 | [SlideChef](https://slidechef.net/templates/) | 免费额度与署名要求以官网为准 |
 | [FPPT](https://dev2.fppt.net/presentation-poster-templates/) | 以官网授权说明为准 |
 | [PlacePlate](https://placeplate.com/blog/free-powerpoint-templates-2026/) / [MEGGYSTUDIO](https://meggystudio.com/blog/free-pitch-deck-template-powerpoint) / [PowerPoint School](https://powerpointschool.com/free-animated-powerpoint-presentation-template/) / [ClassPoint](https://www.classpoint.io/blog/animated-powerpoint-presentation-templates) | 免费 Morph/动态样例，下载与使用条件以各站页面为准，保留原作者标识 |
+| [Pinterest](https://www.pinterest.com/) | 灵感站：图版权归创作者，官方帮助中心明示使用须向版权持有人许可；只借构图配色，不下载进正式 PPT |
+| [Behance](https://www.behance.net/)（Adobe） | 灵感站：作者保留全部权利，平台仅展示/推广许可；个别 CC/付费授权按作品标注，只借版式骨架 |
+| [花瓣网](https://huaban.com/) | 灵感站：灵感区为用户采集图，采集不等于授权；商用素材频道标注授权者才可按协议用，逐张核 |
 | [Unsplash](https://unsplash.com) / [Pexels](https://www.pexels.com/license/) / [Pixabay](https://pixabay.com) | 各自内容许可证：免费商用、免署名（细则与禁转售等限制见官网） |
 | Openverse / Wikimedia Commons / [CC0图库 cc0.cn](https://www.qianzhifang.com/tools/cc0-tu-ku) | 逐图授权，优先选 CC0，逐项核对 |
 | [unDraw](https://undraw.co/license) | 免费商用免署名；禁打包分发、禁建同类服务、禁 AI 训练 |
