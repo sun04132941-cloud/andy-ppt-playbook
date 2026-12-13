@@ -27,6 +27,12 @@
 
 分工：灵感三站定方向（构图/配色/骨架）→ 免费图库或真实照片落图 → ppt-master 按规范重建。账号是 使用者 本人的，不索取密码；需要登录态浏览时走浏览器已登录会话。
 
+选图题材扩展（2026-12-13 定）：工程类、工控类、电气类都可以找。检索词按类（中文站用中文词，Pinterest/Behance 用英文词）：
+- **工程类**：物业工程、机电设备、暖通空调、给排水、设备机房、维保巡检；`property engineering`、`MEP engineering`、`HVAC plant room`、`plumbing pump room`、`facility maintenance engineer`。
+- **工控类**：楼宇自控、控制柜、传感器、监控大屏、自动化产线；`building automation BMS`、`PLC control panel`、`industrial control cabinet`、`sensor monitoring`、`SCADA dashboard UI`、`control room screens`。
+- **电气类**：配电房、配电柜、变压器、电缆桥架、电气图纸、开关柜；`electrical substation`、`power distribution panel`、`transformer room`、`cable tray`、`electrical schematic drawing`、`switchgear`。
+红线不变：免费授权且符合目标主题才落图，灵感站只借构图；工控/电气图涉及真实设备参数与图纸时只借氛围构图，不抄具体参数。
+
 ## 授权红线（不绕过）
 
 - 不绕登录墙、付费墙、下载额度；Slidesgo 免费额度用完就等或换站。

@@ -139,3 +139,5 @@ WPS 打开国外 Morph/Zoom 模板时，务必先放映实测；效果降级或�
 | [花瓣网](https://huaban.com/) | 中文采集画板 | 灵感区采集图版权归原作者，采集不等于授权；商用素材频道标注授权才可按协议用 | 中文版式、海报构图、配色采集；检索 `物业汇报PPT`、`小区夜景`、`节能降耗海报` |
 
 选图流程：灵感站找构图 → 免费图库（Unsplash/Pexels/Pixabay）找同主题授权图 → 真实工作照片优先。选用要求免费且符合目标主题，不符合免费授权的一律只作灵感不下载。
+
+选图题材扩展（2026-12-13）：工程类、工控类、电气类都可以找。工程类：物业工程、机电设备、暖通空调、给排水（`property engineering`、`MEP engineering`、`HVAC plant room`）；工控类：楼宇自控 BMS、PLC、控制柜、传感器、SCADA 界面（`building automation BMS`、`PLC control panel`、`SCADA dashboard UI`）；电气类：配电房、配电柜、变压器、电缆、电气图纸（`electrical substation`、`power distribution panel`、`electrical schematic drawing`）。红线不变：免费授权符合主题才落图，灵感站只借构图。
