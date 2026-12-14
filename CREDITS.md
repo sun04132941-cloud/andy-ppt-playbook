@@ -77,6 +77,7 @@ OFL 允许免费商用与嵌入，但不得单独出售字体本身；再分发�
 | [FPPT](https://dev2.fppt.net/presentation-poster-templates/) | 以官网授权说明为准 |
 | [PlacePlate](https://placeplate.com/blog/free-powerpoint-templates-2026/) / [MEGGYSTUDIO](https://meggystudio.com/blog/free-pitch-deck-template-powerpoint) / [PowerPoint School](https://powerpointschool.com/free-animated-powerpoint-presentation-template/) / [ClassPoint](https://www.classpoint.io/blog/animated-powerpoint-presentation-templates) | 免费 Morph/动态样例，下载与使用条件以各站页面为准，保留原作者标识 |
 | 抖音创作者 昭昭努力绘图 / 36.5度°PPT | 学习参考：科研绘图图型与年终述职页型结构，克制借鉴样貌；作品版权归创作者，本仓不收录其图片与整套设计 |
+| 抖音创作者 感觉鹿PPT / 城墙上的光 | 学习参考：层级渐变（透明度阶梯矩形）与三图折叠透视（三维旋转+映像）手法参数；作品版权归创作者，本仓不收录其图片与整套设计 |
 | [Pinterest](https://www.pinterest.com/) | 灵感站：图版权归创作者，官方帮助中心明示使用须向版权持有人许可；只借构图配色，不下载进正式 PPT |
 | [Behance](https://www.behance.net/)（Adobe） | 灵感站：作者保留全部权利，平台仅展示/推广许可；个别 CC/付费授权按作品标注，只借版式骨架 |
 | [花瓣网](https://huaban.com/) | 灵感站：灵感区为用户采集图，采集不等于授权；商用素材频道标注授权者才可按协议用，逐张核 |
